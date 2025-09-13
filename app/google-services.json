@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849554627481",
+    "project_id": "listaseries-c78e6",
+    "storage_bucket": "listaseries-c78e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849554627481:android:efa14f98f45d1bcfb95108",
+        "android_client_info": {
+          "package_name": "com.example.lista_series"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5j4I4zKu6BK2VKoiFAufpbKKCFpP-1Ig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
